@@ -1,0 +1,22 @@
+.env
+.env.*
+!.env.example
+local/
+data/
+*.jsonl
+*.parquet
+*.orc
+*.csv
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+
+# Protecao adicional para publicacao
+*.tsv
+*.zip
+*.tar.gz
+*.pem
+*.key
+*.jks
+metastore_db/
