@@ -1,3 +1,47 @@
+# Eixão do Lazer Analytics — v0.4.0
+
+![Eixão do Lazer Analytics](assets/cabecalho.webp)
+
+Projeto Integrador V-B — PUC Goiás.
+
+Pipeline de Engenharia de Dados para análise temática
+de mídias sociais relacionadas ao Eixão do Lazer,
+utilizando Python, Apache Hadoop/HDFS, Apache Hive,
+HiveQL e Streamlit.
+
+## Versão atual — v0.4.0
+
+- Nova identidade visual inspirada em Brasília.
+- Logomarca com ipês, aves do Cerrado e bicicletas.
+- Dashboard com navegação lateral.
+- Indicadores organizados em cartões.
+- Gráficos analíticos interativos.
+- Preservação da arquitetura e dos resultados do Hive.
+- Controle de qualidade e rastreabilidade.
+
+## Documentação
+
+- [Versão 0.4.0](README_v040.md)
+- [Versão 0.3.0](README_v030.md)
+
+## Transparência metodológica
+
+A solução foi executada com 300 registros sintéticos
+e seis consultas HiveQL.
+
+Os resultados demonstram a funcionalidade técnica
+do pipeline, mas não representam demanda real
+de mercado ou comportamento observado.
+
+A integração com dados reais de mídias sociais
+constitui uma possibilidade de evolução do projeto.
+
+---
+
+## Histórico de desenvolvimento
+
+O conteúdo a seguir documenta as versões anteriores.
+
 # Eixão do Lazer Analytics — v0.3.0
 
 Projeto Integrador V-B — PUC Goiás.
