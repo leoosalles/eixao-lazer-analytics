@@ -1,0 +1,709 @@
+{
+  "metadata": {
+    "version": "0.3.0",
+    "origin": "sintetico",
+    "lot": "demo01",
+    "database": "eixao_sintetico_demo01",
+    "start": "2026-09-01",
+    "end": "2026-11-30",
+    "seed": 42,
+    "total": 300,
+    "quality": {
+      "recebidos": 300,
+      "aceitos": 300,
+      "rejeitados": 0,
+      "motivos": {}
+    },
+    "method": "exportacao de resultados Beeline existentes; sem recalculo Hive",
+    "log_name": "02_consultas_20261207_141742.log",
+    "log_sha256": "8be656534d8910edf5fced0330d4aae998b6ed9a524032dfbaa0db066fc79f9f",
+    "exported_at": "2026-12-09T13:11:24.481121+00:00",
+    "query_rows": {
+      "Q01": 3,
+      "Q02": 85,
+      "Q03": 12,
+      "Q04": 3,
+      "Q05": 58,
+      "Q06": 3
+    },
+    "jobs_success": 12,
+    "source_hashes": {
+      "qualidade.json": "b5e9e4be3792e0b8e71536f23b8f42f6a411d53c22d61082de65b99832e96898",
+      "manifesto.json": "30ffae222a17e74215976a6ea9a51f3de5cfdc8b3b2db6be4eaf9b50bbbedc35"
+    },
+    "distribution_note": "Resultados agregados de dados exclusivamente sintéticos; reexportados do log Beeline de origem para demonstração pública."
+  },
+  "queries": {
+    "Q01": [
+      {
+        "theme": "lazer_cultura",
+        "posts": 201
+      },
+      {
+        "theme": "esporte",
+        "posts": 140
+      },
+      {
+        "theme": "vestuario_acessorios",
+        "posts": 89
+      }
+    ],
+    "Q02": [
+      {
+        "day_utc": "2026-09-01",
+        "posts": 2
+      },
+      {
+        "day_utc": "2026-09-02",
+        "posts": 7
+      },
+      {
+        "day_utc": "2026-09-03",
+        "posts": 4
+      },
+      {
+        "day_utc": "2026-09-04",
+        "posts": 3
+      },
+      {
+        "day_utc": "2026-09-05",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-09-07",
+        "posts": 3
+      },
+      {
+        "day_utc": "2026-09-08",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-09-09",
+        "posts": 5
+      },
+      {
+        "day_utc": "2026-09-10",
+        "posts": 2
+      },
+      {
+        "day_utc": "2026-09-11",
+        "posts": 6
+      },
+      {
+        "day_utc": "2026-09-12",
+        "posts": 3
+      },
+      {
+        "day_utc": "2026-09-13",
+        "posts": 8
+      },
+      {
+        "day_utc": "2026-09-14",
+        "posts": 5
+      },
+      {
+        "day_utc": "2026-09-15",
+        "posts": 2
+      },
+      {
+        "day_utc": "2026-09-16",
+        "posts": 7
+      },
+      {
+        "day_utc": "2026-09-17",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-09-18",
+        "posts": 4
+      },
+      {
+        "day_utc": "2026-09-19",
+        "posts": 4
+      },
+      {
+        "day_utc": "2026-09-20",
+        "posts": 2
+      },
+      {
+        "day_utc": "2026-09-22",
+        "posts": 5
+      },
+      {
+        "day_utc": "2026-09-23",
+        "posts": 4
+      },
+      {
+        "day_utc": "2026-09-24",
+        "posts": 2
+      },
+      {
+        "day_utc": "2026-09-25",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-09-26",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-09-27",
+        "posts": 2
+      },
+      {
+        "day_utc": "2026-09-28",
+        "posts": 5
+      },
+      {
+        "day_utc": "2026-09-29",
+        "posts": 3
+      },
+      {
+        "day_utc": "2026-09-30",
+        "posts": 5
+      },
+      {
+        "day_utc": "2026-10-01",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-10-02",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-10-03",
+        "posts": 4
+      },
+      {
+        "day_utc": "2026-10-04",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-10-05",
+        "posts": 4
+      },
+      {
+        "day_utc": "2026-10-06",
+        "posts": 7
+      },
+      {
+        "day_utc": "2026-10-07",
+        "posts": 5
+      },
+      {
+        "day_utc": "2026-10-08",
+        "posts": 4
+      },
+      {
+        "day_utc": "2026-10-09",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-10-10",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-10-11",
+        "posts": 7
+      },
+      {
+        "day_utc": "2026-10-12",
+        "posts": 2
+      },
+      {
+        "day_utc": "2026-10-13",
+        "posts": 4
+      },
+      {
+        "day_utc": "2026-10-14",
+        "posts": 4
+      },
+      {
+        "day_utc": "2026-10-15",
+        "posts": 6
+      },
+      {
+        "day_utc": "2026-10-16",
+        "posts": 2
+      },
+      {
+        "day_utc": "2026-10-17",
+        "posts": 3
+      },
+      {
+        "day_utc": "2026-10-18",
+        "posts": 3
+      },
+      {
+        "day_utc": "2026-10-19",
+        "posts": 9
+      },
+      {
+        "day_utc": "2026-10-20",
+        "posts": 4
+      },
+      {
+        "day_utc": "2026-10-22",
+        "posts": 2
+      },
+      {
+        "day_utc": "2026-10-23",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-10-24",
+        "posts": 2
+      },
+      {
+        "day_utc": "2026-10-25",
+        "posts": 2
+      },
+      {
+        "day_utc": "2026-10-26",
+        "posts": 3
+      },
+      {
+        "day_utc": "2026-10-27",
+        "posts": 8
+      },
+      {
+        "day_utc": "2026-10-28",
+        "posts": 5
+      },
+      {
+        "day_utc": "2026-10-29",
+        "posts": 3
+      },
+      {
+        "day_utc": "2026-10-30",
+        "posts": 4
+      },
+      {
+        "day_utc": "2026-10-31",
+        "posts": 6
+      },
+      {
+        "day_utc": "2026-11-01",
+        "posts": 3
+      },
+      {
+        "day_utc": "2026-11-02",
+        "posts": 2
+      },
+      {
+        "day_utc": "2026-11-03",
+        "posts": 2
+      },
+      {
+        "day_utc": "2026-11-04",
+        "posts": 5
+      },
+      {
+        "day_utc": "2026-11-05",
+        "posts": 7
+      },
+      {
+        "day_utc": "2026-11-06",
+        "posts": 5
+      },
+      {
+        "day_utc": "2026-11-07",
+        "posts": 2
+      },
+      {
+        "day_utc": "2026-11-08",
+        "posts": 2
+      },
+      {
+        "day_utc": "2026-11-09",
+        "posts": 3
+      },
+      {
+        "day_utc": "2026-11-10",
+        "posts": 3
+      },
+      {
+        "day_utc": "2026-11-13",
+        "posts": 4
+      },
+      {
+        "day_utc": "2026-11-14",
+        "posts": 4
+      },
+      {
+        "day_utc": "2026-11-15",
+        "posts": 5
+      },
+      {
+        "day_utc": "2026-11-16",
+        "posts": 3
+      },
+      {
+        "day_utc": "2026-11-17",
+        "posts": 4
+      },
+      {
+        "day_utc": "2026-11-18",
+        "posts": 5
+      },
+      {
+        "day_utc": "2026-11-19",
+        "posts": 4
+      },
+      {
+        "day_utc": "2026-11-20",
+        "posts": 4
+      },
+      {
+        "day_utc": "2026-11-21",
+        "posts": 3
+      },
+      {
+        "day_utc": "2026-11-22",
+        "posts": 3
+      },
+      {
+        "day_utc": "2026-11-24",
+        "posts": 2
+      },
+      {
+        "day_utc": "2026-11-25",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-11-26",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-11-27",
+        "posts": 3
+      },
+      {
+        "day_utc": "2026-11-28",
+        "posts": 3
+      },
+      {
+        "day_utc": "2026-11-29",
+        "posts": 4
+      },
+      {
+        "day_utc": "2026-11-30",
+        "posts": 6
+      }
+    ],
+    "Q03": [
+      {
+        "tag": "cultura",
+        "posts": 58
+      },
+      {
+        "tag": "feira",
+        "posts": 58
+      },
+      {
+        "tag": "acessorios",
+        "posts": 55
+      },
+      {
+        "tag": "bones",
+        "posts": 55
+      },
+      {
+        "tag": "ciclismo",
+        "posts": 54
+      },
+      {
+        "tag": "pedal",
+        "posts": 54
+      },
+      {
+        "tag": "caminhada",
+        "posts": 50
+      },
+      {
+        "tag": "corrida",
+        "posts": 50
+      },
+      {
+        "tag": "convivencia",
+        "posts": 49
+      },
+      {
+        "tag": "lazer",
+        "posts": 49
+      },
+      {
+        "tag": "camisetas",
+        "posts": 34
+      },
+      {
+        "tag": "vestuario",
+        "posts": 34
+      }
+    ],
+    "Q04": [
+      {
+        "scope": "direto",
+        "posts": 109
+      },
+      {
+        "scope": "eixao_contextual",
+        "posts": 107
+      },
+      {
+        "scope": "brasilia_tematico",
+        "posts": 84
+      }
+    ],
+    "Q05": [
+      {
+        "day_utc": "2026-09-01",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-09-02",
+        "posts": 2
+      },
+      {
+        "day_utc": "2026-09-03",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-09-04",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-09-07",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-09-09",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-09-10",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-09-13",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-09-14",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-09-16",
+        "posts": 2
+      },
+      {
+        "day_utc": "2026-09-19",
+        "posts": 3
+      },
+      {
+        "day_utc": "2026-09-20",
+        "posts": 2
+      },
+      {
+        "day_utc": "2026-09-22",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-09-23",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-09-24",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-09-28",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-09-29",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-09-30",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-10-05",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-10-06",
+        "posts": 2
+      },
+      {
+        "day_utc": "2026-10-07",
+        "posts": 2
+      },
+      {
+        "day_utc": "2026-10-09",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-10-10",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-10-11",
+        "posts": 3
+      },
+      {
+        "day_utc": "2026-10-13",
+        "posts": 3
+      },
+      {
+        "day_utc": "2026-10-14",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-10-15",
+        "posts": 2
+      },
+      {
+        "day_utc": "2026-10-17",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-10-18",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-10-19",
+        "posts": 3
+      },
+      {
+        "day_utc": "2026-10-22",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-10-23",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-10-25",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-10-27",
+        "posts": 3
+      },
+      {
+        "day_utc": "2026-10-28",
+        "posts": 2
+      },
+      {
+        "day_utc": "2026-10-29",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-10-31",
+        "posts": 3
+      },
+      {
+        "day_utc": "2026-11-01",
+        "posts": 3
+      },
+      {
+        "day_utc": "2026-11-03",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-11-04",
+        "posts": 2
+      },
+      {
+        "day_utc": "2026-11-05",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-11-06",
+        "posts": 2
+      },
+      {
+        "day_utc": "2026-11-07",
+        "posts": 2
+      },
+      {
+        "day_utc": "2026-11-10",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-11-13",
+        "posts": 2
+      },
+      {
+        "day_utc": "2026-11-15",
+        "posts": 2
+      },
+      {
+        "day_utc": "2026-11-16",
+        "posts": 2
+      },
+      {
+        "day_utc": "2026-11-17",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-11-18",
+        "posts": 3
+      },
+      {
+        "day_utc": "2026-11-19",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-11-20",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-11-21",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-11-22",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-11-24",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-11-27",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-11-28",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-11-29",
+        "posts": 1
+      },
+      {
+        "day_utc": "2026-11-30",
+        "posts": 3
+      }
+    ],
+    "Q06": [
+      {
+        "theme": "esporte",
+        "n_com_curtidas": 126,
+        "media_curtidas": 26.825396825396826
+      },
+      {
+        "theme": "lazer_cultura",
+        "n_com_curtidas": 184,
+        "media_curtidas": 26.206521739130434
+      },
+      {
+        "theme": "vestuario_acessorios",
+        "n_com_curtidas": 82,
+        "media_curtidas": 25.097560975609756
+      }
+    ]
+  }
+}

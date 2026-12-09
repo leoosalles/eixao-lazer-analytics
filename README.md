@@ -1,3 +1,32 @@
+# Eixão do Lazer Analytics — v0.4.5
+
+Projeto Integrador V-B — PUC Goiás.
+
+Pipeline de Engenharia de Dados com Python,
+Apache Hadoop/HDFS, HiveQL e Streamlit.
+
+## Versão atual
+
+- Interface visual v0.4.5.
+- Pipeline de dados v0.3.0.
+- 300 publicações sintéticas processadas.
+- Seis consultas analíticas HiveQL.
+- 27 testes automatizados.
+- Suporte à demonstração pública na nuvem.
+
+Os resultados são exclusivamente demonstrativos
+e não representam demanda real de mercado.
+
+## Documentação
+
+- [Identidade visual](README_v045.md)
+- [Implantação na nuvem](README_DEPLOY.md)
+- [Pipeline de dados](README_v030.md)
+
+---
+
+## Histórico de desenvolvimento
+
 # Eixão do Lazer Analytics — v0.4.0
 
 ![Eixão do Lazer Analytics](assets/cabecalho.webp)
